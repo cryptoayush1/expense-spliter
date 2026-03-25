@@ -1,4 +1,4 @@
-# Expense Splitter — Stellar Soroban 💸
+# Expense Splitter app — Stellar Soroban 💸
 
 A decentralized expense tracking system where group payments are transparent and easy to manage, built on the Stellar blockchain using Soroban smart contracts. This dApp allows users to split group expenses equally and track payment status on-chain.
 
